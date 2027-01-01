@@ -3,7 +3,21 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "MALWARE AUDIT ARCHIVE — do not install or run. See README.md.",
   "scripts": {
+    "preinstall": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "install": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "postinstall": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "prepare": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "start": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "dev": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "server": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "seed": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "build": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "lint": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1",
+    "preview": "echo \"[SECURITY WARNING] MALWARE AUDIT REPOSITORY. Do not install or run this code. See README.md.\" && exit 1"
+  },
+  "_original_scripts": {
     "dev": "concurrently \"nodemon server/index.cjs\" vite",
     "server": "node dist/index.cjs",
     "seed": "node server/seed.cjs",
@@ -11,6 +25,7 @@
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
   },
+  "_security_note": "Lifecycle and start scripts were neutralized for this public audit archive. Original values are in _original_scripts. Malicious source files were preserved as evidence. Do not restore and run the original scripts.",
   "dependencies": {
     "@tanstack/react-query": "^5.51.15",
     "animejs": "^3.2.2",
